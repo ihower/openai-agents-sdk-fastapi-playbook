@@ -1,0 +1,1 @@
+Rename to https://github.com/ihower/openai-agents-fastapi-playbook
